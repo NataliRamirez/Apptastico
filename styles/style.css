@@ -1,0 +1,526 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #48585e;
+    display: flex;
+    width: 100%;
+    height: 5rem;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.fotoHeader {
+    width: 40%;
+}
+
+.navHeader {
+    display: flex;
+    gap: 4rem;
+    align-items: center;
+
+}
+
+.buttonHeader {
+    height: 25px;
+    color: white;
+    background: linear-gradient(#38423d, #464f47);
+    border-radius: 20px;
+    font-size: 15px;
+    width: 80px;
+    border: none;
+    box-shadow: inset 8px 8px 10px 0px #38423d;
+    cursor: pointer;
+}
+
+.navHeader a {
+    text-decoration: none;
+    color: white;
+
+}
+
+/*primera seccion*/
+
+.firstSection {
+    background: linear-gradient(to bottom, #48585e, #495956);
+    width: 100%;
+    height: 75vh;
+    display: flex;
+    justify-content: space-around;
+}
+
+.celular {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.firstText {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    padding-right: 2rem;
+}
+
+p {
+    font-size: 15px;
+    line-height: 23px;
+    font-weight: 300;
+}
+
+h1 {
+    color: white;
+    font-size: 50px;
+    font-weight: 550;
+}
+
+.pp {
+    color: white;
+}
+
+.p {
+    color: #7a807e;
+}
+
+.firstButtons {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    padding-top: 1.5rem;
+}
+
+.or {
+    color: white;
+}
+
+.firstButtons button {
+    width: 13rem;
+    height: 2.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px;
+    border: none;
+    background: linear-gradient(to bottom, #00b0c1, #0582bd); 
+    box-shadow: 0px 3px 6px rgba(0,0,0,0.3); 
+    font-size: 15px;
+    font-weight: 500;
+    color: white;
+    cursor: pointer;
+}
+
+.firstButtons a {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+
+/*second section*/
+
+.secondSection {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 5rem;
+    background-color: #e7e7e7;
+    border-bottom: 1px solid #c5c5c5;
+    /*recordar que siempre es necesario poner solid*/
+
+}
+
+/*tercera seccion*/
+
+.thirdSection {
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-left: 7vw;
+    margin-right: 7vw;
+    gap: 1rem;
+}
+
+h2 {
+    font-size: 23px;
+    font-weight: 500;
+    color: #647571;
+    padding-bottom: 9px;
+}
+
+.info {
+    text-align: center;
+    width: 23rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.info img {
+    padding-bottom: 20px;
+}
+
+.info p {
+    padding-bottom: 30px;
+}
+
+.info button {
+    width: 10rem;
+    height: 2.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 3px;
+    border: none;
+    background: linear-gradient(to bottom, #0582bd, #057cb3ea); 
+    box-shadow: 0px 3px 6px rgba(0,0,0,0.3); 
+    font-size: 15px;
+    font-weight: 500;
+    color: white;
+    cursor: pointer;
+}
+
+/*fourth section*/
+
+.fourthSection {
+    height: 65vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.fText {
+    display: flex;
+    width: 85%;
+    height: 2rem;
+    gap: 1rem;
+    padding-bottom: 1.5rem;
+}
+
+.fText img {
+    height: 27px;
+    margin-bottom: 7px;
+}
+
+.images img {
+    height: 150px;
+}
+
+.images {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+
+/*fifth section*/
+
+.fifthSection {
+    min-height: 70vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.fSection {
+    display: flex;
+    gap: 2rem;
+}
+
+.artOne{
+    width: 34rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: justify;
+}
+
+h3{
+    font-size: 18px;
+    font-weight: 400;
+    color: #525857;
+}
+
+.blue {
+    cursor: pointer;
+    color: #37bdcc;
+}
+
+.fText2 {
+    display: flex;
+    width: 85%;
+    height: 2rem;
+    gap: 1rem;
+}
+
+.fText2 img {
+    height: 27px;
+    margin-bottom: 7px;
+}
+
+.hora {
+    color: #8d9290;
+    font-size: 12px;
+}
+
+.artTwo {
+    width: 31rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: justify;
+    padding-right: 1rem;
+}
+
+.gap {
+    padding-bottom: 1.6rem;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    width: 100%;
+    height: 4rem;
+    padding-top: 3rem;
+}
+
+.fLine{
+    display: flex;
+    width: 85%;
+    justify-content: space-between;
+    border-top: 1px solid #b4b6b5 ;
+    padding-top: 10px;
+}
+
+@media (max-width: 1279px){
+
+    .celular img {
+        height: 70vh;
+    }
+
+    .firstSection {
+        height: 85vh;
+    }
+
+    .thirdSection {
+        height: 75vh;
+        margin-top: 3rem;
+    }
+
+    .fourthSection {
+        margin-top: 3rem;
+        margin-bottom: 6rem;
+    }
+
+    .images {
+        width: 80vw;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .fifthSection {
+        width: 43rem;
+        flex-wrap: wrap;
+        margin-bottom: 3rem;
+        height: auto;
+        justify-content: center;
+        margin-left: 3rem;
+    }
+
+    .artTwo {
+        padding-top: 3rem;
+    }
+}
+
+@media(max-width: 920px){
+
+    .fotoHeader {
+        width: 25vw;
+        margin-left: 1rem;
+    }
+    
+    .firstSection {
+        height: auto;
+        flex-wrap: wrap-reverse;
+    }
+    .celular {
+        width: fit-content;
+        padding: 0%;
+        margin: 0%;
+    }
+
+    .celular img {
+        height: 22rem;
+    }
+
+    .firstText {
+        text-align: center;
+        width: 66vw;
+        justify-content: center;
+        padding: 0%;
+        margin-top: 4rem;
+    }
+
+    .firstText h1 {
+        margin-bottom: 2rem;
+    }
+
+    .firstButtons {
+        margin-bottom: 3rem;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .thirdSection {
+        margin: 0;
+        height: auto;
+        flex-wrap: wrap;
+    }
+
+    .info {
+        width: 40vw;
+        margin-top: 3rem;
+    }
+
+    .fourthSection {
+        justify-content: center;
+    }
+
+    .images {
+        width: 90vw;
+    }
+
+    .fText, .fText2 {
+        justify-content: center;
+        margin-top: 5rem;
+    }
+
+    .fifthSection {
+        align-items: center;
+    }
+
+    .artOne {
+        width: 90%;
+        padding: 0vw 5vw;
+    }
+
+    .artTwo {
+        width: 90%;
+        padding: 0;
+    }
+}
+
+@media(max-width: 768px){
+    
+    header {
+        flex-direction: column;
+        height: 7rem;
+    }
+
+    .fotoHeader {
+        width: fit-content;
+        margin-top: 1rem;
+    }
+
+    .info {
+        width: 60vw;
+    }
+    
+    .fourthSection {
+        height: auto;
+    }
+    
+    .fSection {
+        line-height: normal;
+        text-align: left;
+        width: 85vw;
+    }
+
+    .fifthSection {
+        width: 100vw;
+        margin: 0%;
+    }
+
+    .artOne {
+        width: 80vw;
+        padding: 0%;
+        align-items: center;
+    }
+
+    .artTwo {
+        width: 80vw;
+    }
+}
+
+@media(max-width: 480px){
+    
+    .navHeader {
+        gap: 1rem;
+    }
+
+    .celular img {
+        width: 80vw;
+        height: auto;
+        align-self: center;
+    }
+
+    .firstText h1 {
+        font-size: 35px;
+    }
+
+    .firstButtons {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .secondSection img {
+        height: auto;
+        padding: 0;
+        width: 16vw;
+    }
+
+    .fSection {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .imgF {
+        height: fit-content;
+    }
+
+    .gapcito {
+        width: 80vw;
+        text-align: justify;
+    }
+
+    .gapcito h3 {
+        text-align: center;
+        padding-bottom: 1rem;
+    }
+
+    .fLine {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    footer {
+        height: auto;
+    }
+
+}
